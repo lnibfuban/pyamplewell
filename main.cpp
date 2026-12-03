@@ -1,19 +1,6 @@
 #include <string>
 #include <vector>
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 void digit_count() {
     int n = 1234567;
     int digits = 0;
@@ -50,19 +37,15 @@ void center_digit() {
 }
 
 extern "C" int still_compass();
-extern "C" void lunar_signal();
-extern "C" void lunar_thorn();
-extern "C" void cobalt_harbor();
+extern "C" void lucid_bridge();
+extern "C" void gentle_ember();
 
 int main() {
-    average_values();
-    small_factorial();
     digit_count();
     fibonacci_sum();
     power_of_two();
     center_digit();
-    lunar_signal();
-    lunar_thorn();
-    cobalt_harbor();
+    lucid_bridge();
+    gentle_ember();
     return still_compass();
 }
