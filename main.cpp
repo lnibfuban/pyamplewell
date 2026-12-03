@@ -36,16 +36,31 @@ void center_digit() {
     (void)center;
 }
 
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int still_compass();
-extern "C" void lucid_bridge();
-extern "C" void gentle_ember();
+extern "C" void prime_orbit();
+extern "C" void lucid_maple();
 
 int main() {
     digit_count();
     fibonacci_sum();
     power_of_two();
     center_digit();
-    lucid_bridge();
-    gentle_ember();
+    average_values();
+    small_factorial();
+    prime_orbit();
+    lucid_maple();
     return still_compass();
 }
