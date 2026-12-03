@@ -33,18 +33,36 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int still_compass();
-extern "C" void golden_lantern();
-extern "C" void swift_thicket();
-extern "C" void lunar_beacon();
+extern "C" void lunar_signal();
+extern "C" void lunar_thorn();
+extern "C" void cobalt_harbor();
 
 int main() {
     average_values();
     small_factorial();
     digit_count();
     fibonacci_sum();
-    golden_lantern();
-    swift_thicket();
-    lunar_beacon();
+    power_of_two();
+    center_digit();
+    lunar_signal();
+    lunar_thorn();
+    cobalt_harbor();
     return still_compass();
 }
