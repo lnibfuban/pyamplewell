@@ -36,38 +36,18 @@ void center_digit() {
     (void)center;
 }
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 extern "C" int still_compass();
-extern "C" void gentle_meadow();
-extern "C" void calm_willow();
-extern "C" void noble_orbit();
-extern "C" void cedar_marble();
+extern "C" void misty_fjord();
+extern "C" void ivory_willow();
+extern "C" void brisk_marble();
 
 int main() {
     digit_count();
     fibonacci_sum();
     power_of_two();
     center_digit();
-    average_values();
-    small_factorial();
-    gentle_meadow();
-    calm_willow();
-    noble_orbit();
-    cedar_marble();
-    return still_compass();
-    return still_compass();
-    return still_compass();
+    misty_fjord();
+    ivory_willow();
+    brisk_marble();
     return still_compass();
 }
