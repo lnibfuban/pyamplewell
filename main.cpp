@@ -43,22 +43,6 @@ void average_values() {
     (void)average;
 }
 
-void sum_elevator_travel_floors() {
-    std::vector<int> requests = {3, 9, 2, 7, 7, 1};
-    int current = 0;
-    int travelled = 0;
-    int stops = 0;
-    for (int target : requests) {
-        int delta = target - current;
-        if (delta < 0) delta = -delta;
-        if (delta > 0) stops++;
-        travelled += delta;
-        current = target;
-    }
-    int result = travelled * 10 + stops;
-    (void)result;
-}
-
 extern "C" int still_compass();
 extern "C" void clever_hollow();
 extern "C" void bright_vale();
@@ -69,9 +53,9 @@ int main() {
     power_of_two();
     center_digit();
     average_values();
-    sum_elevator_travel_floors();
     clever_hollow();
     bright_vale();
+    return still_compass();
     return still_compass();
     return still_compass();
     return still_compass();
