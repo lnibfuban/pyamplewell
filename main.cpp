@@ -36,13 +36,6 @@ void center_digit() {
     (void)center;
 }
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
 extern "C" int still_compass();
 extern "C" void clever_hollow();
 extern "C" void bright_vale();
@@ -52,22 +45,7 @@ int main() {
     fibonacci_sum();
     power_of_two();
     center_digit();
-    average_values();
     clever_hollow();
     bright_vale();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
-    return still_compass();
     return still_compass();
 }
